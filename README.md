@@ -1,49 +1,92 @@
+# COMP3074 - Assignment 2
+
+## React Native Pay Calculator
+
+This project is a React Native Pay Calculator created for COMP3074 - Mobile Application Development I.
+
+The application allows the user to enter:
+
+- Hours worked
+- Hourly rate
+- Tax rate
+
+The application calculates:
+
+- Regular pay
+- Overtime pay
+- Total pay
+- Tax
+
+Overtime is calculated at 1.5 times the hourly rate for hours worked over 40.
+
+---
+
+## Navigation
+
+The application uses React Navigation with a Drawer Navigator.
+
+The drawer includes:
+
+- Pay Calculator
+- About
+
+The About screen displays the student's full name and student ID.
+
+---
+
+## Technologies Used
+
+- React Native
+- Expo
+- JavaScript
+- React Navigation
+- Drawer Navigator
+- Android Emulator
+
+---
+
 ## Application Screenshots
 
 ### Regular Pay Example
 
-Example using:
+40 hours worked at $20 per hour with a 13% tax rate.
 
-- Hours Worked: 40
-- Hourly Rate: $20
-- Tax Rate: 13%
-
-Results:
-
-- Pay: $800.00
-- Overtime Pay: $0.00
-- Total Pay: $800.00
-- Tax: $104.00
-
-![Regular Pay Calculator](./screenshots/pay_calculator_regular.png)
-
----
+![Regular Pay Calculator](screenshots/pay_calculator_regular.png)
 
 ### Overtime Pay Example
 
-Example using:
+100 hours worked at $10 per hour with a 13% tax rate.
 
-- Hours Worked: 100
-- Hourly Rate: $10
-- Tax Rate: 13%
+In this example:
 
-Results:
-
-- Pay: $400.00
+- Regular Pay: $400.00
 - Overtime Pay: $900.00
 - Total Pay: $1300.00
 - Tax: $52.00
 
-The assignment specifies the tax formula as:
+The tax is calculated only from the regular pay because the assignment uses this formula:
 
 `tax = pay × tax_rate`
 
-For this reason, tax is calculated using the regular pay only.
+The overtime pay is calculated separately and is not included in the tax calculation.
 
-Overtime pay is calculated separately and is not included in the tax calculation.
+![Overtime Pay Calculator](screenshots/pay_calculator_overtime.png)
 
-In this example:
+---
 
-`$400 × 13% = $52`
+## Student Information
 
-![Overtime Pay Calculator](./screenshots/pay_calculator_overtime.png)
+**Name:** Jorge Josmer Duvan Echavarria Quinones
+
+**Student ID:** 101507702
+
+**Course:** COMP3074 - Mobile Application Development I
+
+---
+
+## How to Run the Application
+
+Install the project dependencies:
+
+```bash
+npm install
